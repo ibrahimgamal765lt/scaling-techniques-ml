@@ -1,0 +1,92 @@
+{
+  "WDBC": {
+    "name": "Breast Cancer (WDBC)",
+    "field": "Medicine",
+    "samples_raw": 569,
+    "samples": 569,
+    "features": 30,
+    "classes": 2,
+    "class_names": [
+      "Benign",
+      "Malignant"
+    ],
+    "class_counts": [
+      357,
+      212
+    ],
+    "missing_pct": 0.0,
+    "duplicates_removed": 0,
+    "minority_pct": 37.26,
+    "feature_range_ratio": 6.7886913911099525,
+    "notes": "ID removed; diagnosis encoded malignant = 1",
+    "invalid_pct": 0.0
+  },
+  "HCV": {
+    "name": "HCV (Hepatitis C)",
+    "field": "Medicine",
+    "samples_raw": 615,
+    "samples": 615,
+    "features": 12,
+    "classes": 2,
+    "class_names": [
+      "Healthy",
+      "Liver disease"
+    ],
+    "class_counts": [
+      540,
+      75
+    ],
+    "missing_pct": 0.36,
+    "duplicates_removed": 0,
+    "minority_pct": 12.2,
+    "feature_range_ratio": 3.1299717055462297,
+    "notes": "Sex encoded 1/0; 5 categories merged to healthy vs disease; 0 negative (invalid) values; missing values imputed by median inside CV",
+    "invalid_pct": 0.0
+  },
+  "Raisin": {
+    "name": "Raisin",
+    "field": "Agriculture",
+    "samples_raw": 900,
+    "samples": 900,
+    "features": 7,
+    "classes": 2,
+    "class_names": [
+      "Kecimen",
+      "Besni"
+    ],
+    "class_counts": [
+      450,
+      450
+    ],
+    "missing_pct": 0.0,
+    "duplicates_removed": 0,
+    "minority_pct": 50.0,
+    "feature_range_ratio": 5.90189479937747,
+    "notes": "Class encoded Kecimen = 0, Besni = 1",
+    "invalid_pct": 0.0
+  },
+  "Dropout": {
+    "name": "Students' Dropout",
+    "field": "Education",
+    "samples_raw": 4424,
+    "samples": 4424,
+    "features": 36,
+    "classes": 3,
+    "class_names": [
+      "Dropout",
+      "Enrolled",
+      "Graduate"
+    ],
+    "class_counts": [
+      1421,
+      794,
+      2209
+    ],
+    "missing_pct": 0.0,
+    "duplicates_removed": 0,
+    "minority_pct": 17.95,
+    "feature_range_ratio": 4.522487704251755,
+    "notes": "Target encoded Dropout = 0, Enrolled = 1, Graduate = 2; coded categorical attributes kept as provided by UCI",
+    "invalid_pct": 0.0
+  }
+}
